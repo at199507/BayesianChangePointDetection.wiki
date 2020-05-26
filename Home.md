@@ -1,0 +1,7 @@
+Welcome to the BayesianChangePointDetection wiki!
+
+This project is an implementation of Bayesian ChangePoint Detection, from the following paper:  .
+
+A timeseries dataset is assumed to be split into a number of distinct runs, where each run has distinct hyperparameter(s) which control the production of the data in that run. A new run, or changepoint, means there is a change in the hyperparemeters. As expected with Bayesian analysis, a prior distribution is added the hyperparameters, and a prior is the run lengths.   
+
+ 
